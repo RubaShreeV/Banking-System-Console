@@ -1,4 +1,3 @@
-
 # Banking System Console Application
 
 ## Project Overview
@@ -6,11 +5,10 @@ The Banking System Console Application is a Java-based project developed to perf
 
 It allows users to create bank accounts, check account balances, deposit money, withdraw money, and view transaction history.
 
-## Objectives
-- To understand real-world banking operations.
-- To implement Object-Oriented Programming concepts.
-- To manage customer accounts using Java Collections.
-- To maintain transaction records.
+## Internship Details
+- **InternID:** CIS857
+- **Project Name:** Banking System Console
+- **Programming Language:** Java
 
 ## Features
 - Create a new bank account.
@@ -23,10 +21,11 @@ It allows users to create bank accounts, check account balances, deposit money, 
 - Logout from the account.
 
 ## Technologies Used
-- Programming Language: Java
-- IDE: Visual Studio Code
-- Collections: ArrayList and HashMap
-- Interface: Console-based
+- Java
+- Visual Studio Code
+- ArrayList
+- HashMap
+- Console Interface
 
 ## Java Concepts Implemented
 - Classes and Objects
@@ -35,31 +34,26 @@ It allows users to create bank accounts, check account balances, deposit money, 
 - Methods
 - ArrayList
 - HashMap
-- Conditional Statements
-- Loops
+- Loops and Conditional Statements
 - Switch Statements
-
-## Project Structure
-
-Banking-System-Console/
-|
-|-- BankingSystem.java
-|-- README.md
-|-- .gitignore
 
 ## How to Run the Project
 
 1. Install Java JDK.
-2. Download or clone this repository.
-3. Open the project folder in VS Code.
+2. Clone or download this repository.
+3. Open the project in VS Code.
 4. Open the terminal.
-5. Compile the Java program:
+5. Compile:
 
-   javac BankingSystem.java
+```bash
+javac BankingSystem.java
+```
 
-6. Run the application:
+6. Run:
 
-   java BankingSystem
+```bash
+java BankingSystem
+```
 
 ## Future Enhancements
 - PIN-based authentication.
@@ -69,6 +63,8 @@ Banking-System-Console/
 - Improved transaction management.
 
 ## Author
-Ruba Shree V
+**Ruba Shree V**
 
 Department of Information Technology
+
+**InternID: CIS857**
